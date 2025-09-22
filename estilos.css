@@ -1,0 +1,382 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #eae2db;
+  color: #333;
+  line-height: 1.5;
+}
+
+.subtitulo {
+  font-family: 'Chicle', cursive;
+  font-size: 1.8em;
+  text-align: center;
+  margin: 1em 0;
+}
+
+header {
+  text-align: center;
+  padding: 1em;
+}
+
+.logo {
+  width: 120px; 
+  display: block;
+  margin: 0 auto 1em;
+}
+
+.banner {
+  width: 100%;
+  max-height: 270px; 
+  object-fit: cover;
+  margin-bottom: 1em;
+}
+
+.personaje {
+  text-align: center;
+  margin-bottom: 2em;
+  position: relative;
+}
+
+.personaje input {
+  display: none;
+}
+
+.vista-info {
+  display: none;
+}
+
+.toggle:checked ~ .vista-inicial {
+  display: none;
+}
+
+.toggle:checked ~ .vista-info {
+  display: block;
+}
+
+.rueda {
+  width: 200px;
+  height: 200px;
+}
+
+.placa {
+  width: 250px;
+}
+
+.foto-personaje {
+  max-height: 220px;
+}
+
+.btn-toggle {
+  font-family: 'Knewave', cursive;
+  font-size: 1em;
+  background: #e63946;
+  color: white;
+  border: none;
+  padding: 0.5em 1.2em;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;        
+  margin: 1em auto 0;
+  max-width: 150px;     
+  text-align: center;
+}
+
+#diversion {
+  padding: 2em 1em;
+  text-align: center;
+}
+
+.entrevista-img {
+  max-width: 480px;
+  width: 100%;
+  height: auto;
+  margin: 1em auto;
+  display: block;
+}
+
+.btn-entrevista {
+  display: inline-block;
+  font-family: 'Knewave', cursive;
+  background: #457b9d;
+  color: white;
+  padding: 0.6em 1.5em;
+  border-radius: 8px;
+  margin-bottom: 1.5em;
+  text-decoration: none;
+}
+
+.texto-diversion p {
+  margin-bottom: 1em;
+  text-align: justify;
+  font-style: italic;
+}
+
+.extra-texto {
+  display: none;
+}
+
+.toggle-texto {
+  display: none; 
+}
+
+.toggle-texto:checked ~ .extra-texto {
+  display: block;
+}
+
+.btn-leer {
+  display: inline-block;
+  font-family: 'Knewave', cursive;
+  background: #457b9d;
+  color: white;
+  padding: 0.6em 1.5em;
+  border-radius: 8px;
+  margin-top: 1em;
+  cursor: pointer;
+}
+
+.toggle-texto ~ .btn-leer::after {
+  content: "Leer más";
+}
+.toggle-texto:checked ~ .btn-leer::after {
+  content: "Leer menos";
+}
+
+#reseñas {
+  padding: 2em 1em;
+}
+
+.reseña {
+  background: white;
+  padding: 1em;
+  margin-bottom: 1.5em;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.reseña img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+footer {
+  background: #b6b6ce;
+  text-align: center;
+  padding: 2em 1em;
+}
+
+footer p {
+  font-style: italic;
+  font-weight: bold;
+}
+
+.logo-footer {
+  width: 100px;
+  margin-bottom: 1em;
+}
+
+.redes img {
+  width: 24px;
+  height: 24px;
+  margin: 0 0.5em;
+}
+
+@media (min-width: 768px) {
+
+  .logo {
+    width: 180px;
+  }
+
+  .banner {
+    max-height: 576px;
+  }
+
+  #personajes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+  }
+
+  .rueda {
+    width: 250px;
+    height: 250px;
+  }
+
+  .placa {
+    width: 350px;
+  }
+
+  .foto-personaje {
+    max-height: 300px;
+  }
+
+  .entrevista-img {
+    max-width: 700px;
+  }
+
+  .reseña {
+    max-width: 600px;   
+    margin: 0 auto 1.5em; 
+  }
+
+  .reseña img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .logo-footer {
+    width: 100px;
+  }
+
+  .redes img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (min-width: 1025px) {
+.logo {
+  width: 220px;
+}
+
+.banner {
+  max-height: 810px;
+}
+
+#personajes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5em;
+  max-width: 1200px;   
+  margin: 0 auto;
+  padding: 0 1rem;       
+  box-sizing: border-box;
+}
+
+.personaje {
+  text-align: center;
+}
+
+.personaje img {
+  max-width: 100%;     
+  height: auto;
+}
+
+.btn-toggle {
+  display: none;
+}
+
+.vista-info {
+  display: none;
+}
+
+.personaje:hover .vista-inicial {
+  display: none;
+}
+
+.personaje:hover .vista-info {
+  display: block;
+}
+
+.rueda {
+  width: 300px;
+  height: 300px;
+}
+
+.placa {
+  width: 450px;
+}
+
+.foto-personaje {
+  max-height: 400px;
+}
+
+#diversion {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2em;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center; 
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+
+#diversion .subtitulo {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+#diversion > .left-column {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+}
+
+.entrevista-img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 0.8em;
+}
+
+.btn-entrevista {
+  display: inline-block;
+  margin: 0;
+}
+
+.texto-diversion {
+  grid-column: 2;
+  grid-row: 2;
+  font-size: 0.80em;
+  line-height: 1.6;
+}
+
+.extra-texto { display: block !important; }
+.toggle-texto, .btn-leer { display: none !important; }
+
+#reseñas {
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  flex-wrap: wrap;    
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#reseñas .subtitulo {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1.5em;
+}
+
+.reseña {
+  flex: 1;
+}
+
+.reseña img {
+  width: 100px;
+  height: 100px;
+}
+
+.logo-footer {
+  width: 100px;
+}
+
+.redes img {
+  width: 60px;
+  height: 60px;
+}
+}
